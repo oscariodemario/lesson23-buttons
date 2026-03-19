@@ -1,0 +1,105 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+.btn {
+    color: white;
+    padding: 12px;
+    margin: 10px;
+    border: none;
+    cursor: pointer;
+    margin: 10px;
+    border-radius: 15px;
+    font-size: 20px;
+}
+
+img {
+    width: auto;
+    height: 20px;
+    margin-top: 10px;
+}
+
+.youtube {
+    background-color: red;
+}
+
+.youtube:hover {
+    background-color: darkred;
+}
+
+.google {
+    background-color: blue;
+}
+
+.google:hover {
+    background-color: darkblue;
+}
+
+.wikipedia {
+    background-color: gray;
+}
+
+.wikipedia:hover {
+    background-color: darkgray;
+}
+
+.khan {
+    background-color: green;
+}
+
+.khan:hover {
+    background-color: darkgreen;
+}
+
+.canva {
+    background-color: #8F0177;
+}
+
+.canva:hover {
+    background-color: #1A05A2;
+}
+
+.kahoot {
+    background-color: darkviolet;
+}
+
+.kahoot:hover {
+    background-color: purple;
+}
+
+.teams {
+    background-color: #0078D7;
+}
+
+.teams:hover {
+    background-color: #005A9E;
+}
+
+.code {
+    background-color: #0093A4;
+}
+
+.code:hover {
+    background-color: #007784;
+}
+
+.scratch {
+    background-color: #FFCC00;
+}
+
+.scratch:hover {
+    background-color: #E6B800;
+}
+
+.natgeokids {
+    background-color: #FF6600;
+}
+
+.natgeokids:hover {
+    background-color: #E65C00;
+}
